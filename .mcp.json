@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "posthog": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "mcp-remote@latest",
+                "https://mcp.posthog.com/mcp",
+                "--header",
+                "Authorization:${POSTHOG_AUTH_HEADER}"
+            ],
+            "env": {
+                "POSTHOG_AUTH_HEADER": "Bearer phx_UnMQRJXnbNpA8QFUq5uVjsci2enVRrAGevx85szAOO3J19e"
+            }
+        }
+    }
+}
